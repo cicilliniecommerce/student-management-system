@@ -133,5 +133,62 @@ students = [
         "status": "Enrolled",
         "marks": {"Cryptography": 89, "Networks": 76},
     },
+    {
+        "id": 14,
+        "name": "Alessio Cicillini",
+        "email": "alessio.cicillini@uni.ac.uk",
+        "course": "Software Development",
+        "start_date": "2026-10-01",
+        "status": "Enrolled",
+        "marks": {"Python": 85, "Databases": 72},
+    },
 ]
 
+def average(marks: dict[str, int]) -> float | None:
+    """Return the average mark, or None if there are no marks yet."""
+    if not marks:
+        return None
+    return round(mean(marks.values()), 1)
+
+def describe_start(start_date: str, today: date) -> str:
+    """Return how long ago the course started, or how soon it starts."""
+    days = (date.fromisoformat(start_date) - today).days
+    # A positive number of days means the start date is still in the future.
+    if days > 0:
+        return f"starts in {days} days"
+    return f"{-days / 365.25:.1f} years"
+
+def show_students(students: list[dict], today: date) -> None:
+    """Print the students as a table."""
+    print(
+        f"{'ID':<4}{'Name':<20}{'Course':<22}"
+        f"{'Status':<10}{'Average':<9}{'Studying for'}"
+    )
+    for student in students:
+        mark = average(student["marks"])
+        shown = "-" if mark is None else mark
+        print(
+            f"{student['id']:<4}{student['name']:<20}"
+            f"{student['course']:<22}{student['status']:<10}"
+            f"{shown:<9}{describe_start(student['start_date'], today)}"
+        )
+
+def count_by_course(students: list[dict]) -> dict[str, int]:
+    """Return a dictionary counting students on each course."""
+    counts = {}
+    for student in students:
+        course = student["course"]
+        counts[course] = counts.get(course, 0) + 1
+    return counts
+
+def main() -> None:
+    """Show today's date and the class list."""
+    today = date.today()
+    print(f"Student Management System, {today.strftime('%d %B %Y')}\n")
+    show_students(students, today)
+    print()
+    print("Students by course:")
+    print(count_by_course(students))
+
+if __name__ == "__main__":
+    main()
