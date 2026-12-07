@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "name": "Ada Lovelace",
+    "email": "ada.lovelace@uni.ac.uk",
+    "course": "Software Development",
+    "start_date": "2025-09-22",
+    "status": "Enrolled",
+    "marks": {
+      "Python": 78,
+      "Databases": 65
+    },
+    "phone": "07700 900001"
+  },
+  {
+    "id": 2,
+    "name": "Alan Turing",
+    "email": "alan.turing@uni.ac.uk",
+    "course": "Data Science",
+    "start_date": "2024-09-23",
+    "status": "Enrolled",
+    "marks": {
+      "Statistics": 55,
+      "Machine Learning": 48
+    },
+    "phone": "07700 900002"
+  },
+  {
+    "id": 3,
+    "name": "Grace Hopper",
+    "email": "grace.hopper@uni.ac.uk",
+    "course": "Cyber Security",
+    "start_date": "2027-01-25",
+    "status": "Applied",
+    "marks": {},
+    "phone": "07700 900003"
+  },
+  {
+    "id": 4,
+    "name": "Katherine Johnson",
+    "email": "katherine.johnson@uni.ac.uk",
+    "course": "Data Science",
+    "start_date": "2025-09-22",
+    "status": "Enrolled",
+    "marks": {
+      "Statistics": 82,
+      "Python": 91
+    },
+    "phone": "07700 900004"
+  },
+  {
+    "id": 5,
+    "name": "Tim Berners-Lee",
+    "email": "tim.berners-lee@uni.ac.uk",
+    "course": "Software Development",
+    "start_date": "2024-09-23",
+    "status": "Enrolled",
+    "marks": {
+      "Web Technologies": 74,
+      "Databases": 68
+    },
+    "phone": "07700 900005"
+  },
+  {
+    "id": 6,
+    "name": "Margaret Hamilton",
+    "email": "margaret.hamilton@uni.ac.uk",
+    "course": "Cyber Security",
+    "start_date": "2026-01-12",
+    "status": "Enrolled",
+    "marks": {
+      "Networks": 88,
+      "Cryptography": 79
+    },
+    "phone": "07700 900006"
+  },
+  {
+    "id": 7,
+    "name": "Alessio Cicillini",
+    "email": "alessio.cicillini@uni.ac.uk",
+    "course": "Software Development",
+    "start_date": "2026-10-01",
+    "status": "Enrolled",
+    "marks": {
+      "Python": 85,
+      "Databases": 72
+    },
+    "phone": "07700 900007"
+  },
+  {
+    "id": 8,
+    "name": "Radia Perlman",
+    "email": "radia.perlman@uni.ac.uk",
+    "course": "Software Development",
+    "start_date": "2025-09-22",
+    "status": "Enrolled",
+    "marks": {
+      "Python": 85,
+      "Software Engineering": 90
+    },
+    "phone": "07700 900008"
+  },
+  {
+    "id": 9,
+    "name": "Bruce Wayne",
+    "email": "b.wayne@wayneenterprises.com",
+    "course": "MSc Computing",
+    "start_date": "2026-10-05",
+    "status": "Applied",
+    "marks": {},
+    "phone": "08001498223"
+  }
+]
